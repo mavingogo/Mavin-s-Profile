@@ -68,8 +68,8 @@ export const profile = {
 
   // Empty string = button is hidden. Fill these in.
   links: {
-    linkedin: "https://www.linkedin.com/in/mavin-opiyogogo-62bbb2346",
-    github: "", // TODO: https://github.com/<your-username>
+    linkedin: "https://www.linkedin.com/in/mavin-opiyo-gogo-62bbb2346",
+    github: "https://github.com/mavingogo", // TODO: https://github.com/<your-username>
     portfolio: "", // TODO: your deployed portfolio URL (used in the vCard)
     resume: "", // TODO: e.g. "/Mavin_Gogo_CV.pdf" placed in /public
   },
